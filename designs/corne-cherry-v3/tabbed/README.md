@@ -31,11 +31,12 @@
 
 ## 溝幅の変更
 
-Python 3.10以上とShapely 2、ezdxf 1を使います。このディレクトリで次を実行すると、溝幅を2.8 mmにして加工データと配置図を上書きします。親ディレクトリの `tray.svg` から本体固定穴の位置を読みます。
+Ruby 3.3で動作確認済みです。追加のgemは不要です。このディレクトリで次を実行すると、溝幅を2.8 mmにして加工データと配置図を上書きします。親ディレクトリの `tray.svg` から本体固定穴の位置を読みます。
 
 ```sh
-python -m pip install 'shapely>=2,<3' 'ezdxf>=1,<2'
-python generate.py 2.8
+ruby generate.rb 2.8
 ```
+
+指定範囲は2.5〜3.5 mmです。引数を省略すると標準の2.9 mmに戻ります。板厚と突起の深さは3 mmのままです。
 
 [公式基板図面](https://github.com/foostan/crkbd/blob/corne-cherry-v3.0.1/corne-cherry/pcb/corne-cherry.kicad_pcb) · [crkbdの権利表示](../THIRD_PARTY_NOTICES.md)
