@@ -7,3 +7,4 @@
 | 作品 | 材料 | 状態 |
 | --- | --- | --- |
 | [卓上本立て](designs/bookstand/README.md) | 厚さ5 mmの段ボール | 試作設計・実物未検証 |
+| [Corne Cherry v3 ケース](designs/corne-cherry-v3/README.md) | アクリル 1.5 mm・3 mm | 試作設計・実物未検証 |
