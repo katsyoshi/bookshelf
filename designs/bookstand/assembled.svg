@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1088" height="1040" viewBox="0 0 272 260">
+<rect width="100%" height="100%" rx="6" fill="#f8f5ee"/>
+<g stroke="#60391e" stroke-width=".45" stroke-linejoin="round">
+<path transform="matrix(1 .24 0 1 80.9 165.2) translate(-5 -260)" d="M5 260V160H22.5V210H27.5V160H162.5V210H167.5V160H185V260Z" fill="#f0cd92" stroke-width="2"/>
+<path transform="matrix(.42 -.24 0 1 33.7 208.4) translate(-5 -155)" d="M5 155V85L125 5H165V155H152.5V105H147.5V155H22.5V140H17.5V155Z" fill="#d9a467" stroke-width="2"/>
+<path transform="matrix(.42 -.24 0 1 173.7 242) translate(-175 -155)" d="M175 155V85L295 5H335V155H322.5V105H317.5V155H192.5V140H187.5V155Z" fill="#d9a467" stroke-width="2"/>
+<path transform="matrix(1 .24 0 1 26.3 196.4) translate(-5 -295)" d="M5 295V265H22.5V280H27.5V265H162.5V280H167.5V265H185V295Z" fill="#f0cd92" stroke-width="2"/>
+</g></svg>
