@@ -38,4 +38,4 @@ python -m pip install 'shapely>=2,<3' 'ezdxf>=1,<2'
 python generate.py 2.8
 ```
 
-[公式基板図面](https://github.com/foostan/crkbd/blob/corne-cherry-v3.0.1/corne-cherry/pcb/corne-cherry.kicad_pcb) · [原設計のライセンス](../LICENSE)
+[公式基板図面](https://github.com/foostan/crkbd/blob/corne-cherry-v3.0.1/corne-cherry/pcb/corne-cherry.kicad_pcb) · [crkbdの権利表示](../THIRD_PARTY_NOTICES.md)

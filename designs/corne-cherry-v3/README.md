@@ -29,4 +29,4 @@ SVGの用紙は330 × 124 mm。DXFもmm単位です。等倍で読み込み、�
 
 ## 参照元
 
-[foostan/crkbd v3.0.1 基板図面](https://github.com/foostan/crkbd/blob/corne-cherry-v3.0.1/corne-cherry/pcb/corne-cherry.kicad_pcb) · [原設計のMITライセンス](LICENSE) · [公式組み立てガイド](https://github.com/foostan/crkbd/blob/1747b2623b018a7b5acc6d1f7e316debad96a727/docs/corne-cherry/v3/buildguide_jp.md)
+[foostan/crkbd v3.0.1 基板図面](https://github.com/foostan/crkbd/blob/corne-cherry-v3.0.1/corne-cherry/pcb/corne-cherry.kicad_pcb) · [crkbdの権利表示](THIRD_PARTY_NOTICES.md) · [公式組み立てガイド](https://github.com/foostan/crkbd/blob/1747b2623b018a7b5acc6d1f7e316debad96a727/docs/corne-cherry/v3/buildguide_jp.md)

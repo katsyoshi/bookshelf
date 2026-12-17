@@ -1,3 +1,10 @@
+# 第三者の権利表示
+
+## foostan/crkbd — Corne Cherry v3.0.1
+
+外枠と専用底板の設計では、互換性を確保するために基板の外形と固定穴の位置を参照しました。以下は[参照元のMITライセンス](https://github.com/foostan/crkbd/blob/corne-cherry-v3.0.1/LICENSE)です。この表示の対象は foostan/crkbd 由来の部分に限ります。
+
+```text
 MIT License
 
 Copyright (c) 2019 foostan
@@ -19,3 +26,5 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+```
