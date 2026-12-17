@@ -55,7 +55,7 @@ def export(name, width, height, profiles, holes = [])
 end
 
 # Reuse the five PCB mounting holes from the left half of the shared tray.
-tray = File.read(File.join(__dir__, '../tray.svg'))
+tray = File.read(File.join(__dir__, '../layered/tray.svg'))
 pcb_centres = tray.scan(/<circle cx="([\d.]+)" cy="([\d.]+)" r="1\.1"/)
 abort 'Expected ten PCB holes in tray.svg' unless pcb_centres.size == 10
 holes = pcb_centres.first(5).flat_map { |x,y| both(Complex(x.to_f - 5, y.to_f + 3.5)) }
