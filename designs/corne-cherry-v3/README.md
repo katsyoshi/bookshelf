@@ -1,5 +1,7 @@
 # Corne Cherry v3 の木製外枠
 
+[差し込み式の図面と手順](tabbed/README.md) もあります。以下は積層式の説明です。底板は方式ごとに異なります。
+
 42キーのCorne Cherry v3.0.1に取り付ける外枠です。[公式プレート](https://github.com/foostan/crkbd/tree/corne-cherry-v3.0.1/plates/common)の上板と基板、スペーサーはそのまま使い、標準底板を外枠固定穴付きの専用底板に交換します。実機での適合は未確認です。
 
 ![左右の外枠と専用底板を上から見た配置図](preview.svg)
