@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 184" width="960" height="276">
+<rect width="640" height="184" fill="#faf6ed"/>
+<g font-family="sans-serif" font-size="15" text-anchor="middle" fill="#49352a">
+<rect x="40" y="48" width="224" height="84" fill="#ebcd98" stroke="#724729"/>
+<path d="M96 48v84M152 48v84M208 48v84" stroke="#135955" stroke-dasharray="5 3" stroke-width="2"/>
+<text x="152" y="32">16 mm</text><text x="69" y="97">4</text><text x="125" y="97">4</text><text x="181" y="97">4</text><text x="237" y="97">4</text>
+<text x="152" y="158">高さ 6 mm ・ 破線で山折り</text>
+<text x="289" y="96" font-size="26">→</text>
+<path d="M360 59h-31v62h62V59h-29" stroke="#a67241" fill="none" stroke-width="12"/>
+<circle cx="360" cy="90" r="14" fill="#135955"/>
+<text x="360" y="158">断面・中央はM2</text>
+<g fill="#bc8753"><rect x="472" y="42" width="130" height="24"/><rect x="472" y="114" width="130" height="24"/></g>
+<path d="M518 66v48M556 66v48" stroke="#e2b779" stroke-width="8"/>
+<path d="M537 24v122" stroke="#135955" stroke-width="12"/>
+<path d="M521 146h32M523 34h28" stroke="#135955" stroke-width="14"/>
+<text x="537" y="176">木枠と底板で挟む</text>
+</g></svg>
